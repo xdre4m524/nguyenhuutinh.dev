@@ -1,0 +1,18 @@
+/api/socials
+  Cache-Control: no-store
+
+/editor
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+
+/editor/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+
+/editor.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+
+/editor.rsc
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store

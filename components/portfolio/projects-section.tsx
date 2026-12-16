@@ -21,7 +21,7 @@ import { socialIconFor } from './social-icons';
 
 type Project = (typeof siteConfig.projects)[number];
 
-const projectMarks = ['業', '機', '遊', '礎'] as const;
+const projectMarks = ['業', '機', '遊', '鏡'] as const;
 const HEADING_WORDS = ['Scrolls', 'under', 'seal.'];
 const CONTACT_PRIORITY = new Map<string, number>([
   ['email', 0],

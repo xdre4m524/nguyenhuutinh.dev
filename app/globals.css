@@ -1370,7 +1370,7 @@ html[data-ink-view-cursor='active'] [data-cursor='view'] {
 .skills-section {
   align-items: center;
   gap: clamp(42px, 5vw, 82px);
-  padding: 11vh 7vw 7vh;
+  padding: 11vh clamp(144px, 11vw, 178px) 7vh clamp(40px, 6vw, 90px);
 }
 
 .skills-heading {
@@ -1603,7 +1603,7 @@ html[data-ink-view-cursor='active'] [data-cursor='view'] {
 .projects-section {
   flex-direction: column;
   justify-content: center;
-  padding: 10.5vh clamp(74px, 7vw, 120px) 7vh 6vw;
+  padding: 10.5vh clamp(152px, 11.5vw, 186px) 7vh clamp(36px, 5vw, 76px);
 }
 
 .projects-heading {
@@ -2148,7 +2148,7 @@ html[data-ink-view-cursor='active'] [data-cursor='view'] {
 .section-indicator {
   position: fixed;
   top: 50%;
-  right: clamp(18px, 3.1vw, 48px);
+  right: clamp(16px, 2.2vw, 34px);
   z-index: 31;
   display: flex;
   flex-direction: column;
@@ -2640,7 +2640,7 @@ html[data-ink-view-cursor='active'] [data-cursor='view'] {
   flex-direction: column;
   justify-content: flex-start;
   align-items: stretch;
-  padding: 9.5vh 7vw 7vh;
+  padding: 9.5vh clamp(144px, 11vw, 178px) 7vh clamp(40px, 6vw, 90px);
 }
 
 .journey-heading {
@@ -3038,7 +3038,8 @@ html[data-ink-view-cursor='active'] [data-cursor='view'] {
 }
 
 @media (max-width: 1024px) {
-  .skills-section { gap: 30px; padding-inline: 5vw 7vw; }
+  .skills-section { gap: 30px; padding-inline: 5vw clamp(128px, 14vw, 152px); }
+  .projects-section { padding-inline: 5vw clamp(134px, 14.5vw, 158px); }
   .skills-heading { width: 30vw; }
   .skills-composition { width: 61vw; }
   .skill-card { padding: 16px; }

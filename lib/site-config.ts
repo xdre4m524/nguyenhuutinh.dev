@@ -100,10 +100,34 @@ export const siteConfig = {
   ],
   // Work projects stay sealed under NDA—kept brief as modest scroll summaries.
   projects: [
-    { id: 'erp-suite', name: 'ERP Suite', type: 'Web platform · Private', description: 'An internal web ERP bringing inventory, orders, and daily ledgers into one calm desk.', longDescription: 'An internal ERP web application built alongside the team at work for stock, orders, and routine reporting. Specifics stay sealed under NDA.', stack: ['Spring Boot', 'React', 'MySQL'], role: 'Full-stack developer', result: 'Steadily supporting day-to-day operations.', thumbnail: '/assets/project-erp.webp', github: null as string | null, demo: null as string | null },
+    {
+      id: 'erp-suite',
+      name: 'ERP Suite',
+      type: 'Web platform · Private',
+      description: 'A decoupled React SPA & Express API over PostgreSQL—tending orders, ledgers, and 84 admin views on one calm desk.',
+      longDescription: 'A full-stack internal ERP & storefront built with the team (~118k LOC): React 18 + Vite PWA, Tailwind, Radix UI, and TanStack Query on Cloudflare Pages paired with a Node 20 / Express API (PM2 cluster, 61 routes), raw PostgreSQL (228 tables via pg), Sharp WebP pipelines, and VNPay checkout. Specifics stay sealed under NDA.',
+      stack: ['React 18', 'Express', 'PostgreSQL', 'Vite PWA', 'Tailwind'],
+      role: 'Full-stack developer',
+      result: '~118k LOC · 228 tables · 84 admin & 38 public views in daily use.',
+      thumbnail: '/assets/project-erp.webp',
+      github: null as string | null,
+      demo: null as string | null,
+    },
     { id: 'python-automation', name: 'Automation App', type: 'Python tooling · Private', description: 'A small Python helper turning repetitive office routines into a single quiet run.', longDescription: 'An internal Python tool written to ease manual, repetitive workflows into simple repeatable runs. Built at work; details remain sealed under NDA.', stack: ['Python', 'FastAPI', 'SQLite'], role: 'Developer', result: 'Eased routine manual work step by step.', thumbnail: '/assets/project-automation.webp', github: null as string | null, demo: null as string | null },
     { id: 'game-server-revival', name: 'Server Revival', type: 'Game backend · Personal', description: 'Tending to old Java game servers after hours—patching relics so familiar worlds stay lit.', longDescription: 'A free-time study working with legacy Java game servers (NSO/NRO): tracing older source code, mending bugs, and adding small tweaks. Kept private.', stack: ['Java', 'Netty', 'MySQL'], role: 'Hobby maintainer', result: 'Kept an old realm running calmly again.', thumbnail: '/assets/project-revival.webp', github: null as string | null, demo: null as string | null },
-    { id: 'h5-stack', name: 'H5 Stack', type: 'Infrastructure · Personal', description: 'A self-hosted H5 game stack tended quietly on a Linux VPS.', longDescription: 'A personal study setting up and caring for an HTML5 game backend—configuring Linux, Nginx, PHP, and Redis on a VPS to keep everything steady. Private setup.', stack: ['Linux', 'Nginx', 'PHP', 'Redis'], role: 'Setup & maintenance', result: 'Provisioned and cared for on a personal VPS.', thumbnail: '/assets/project-h5.webp', github: null as string | null, demo: null as string | null },
+    {
+      id: 'idesk-remote',
+      name: 'iDeskRemote',
+      type: 'Desktop · Open source',
+      description: 'A lean Win32 C++ tool mirroring iPhone screen & sound over USB with low-latency game key mapping.',
+      longDescription: 'An open-source native Windows app (< 1 MB) written in plain Win32 C++20 around a low-latency GPU H.264 stream and Python HID bridge—bringing iPhone video and audio over USB at 60 fps with mouse, keyboard, XInput gamepad support, and a visual 13-control key-map editor for mobile games.',
+      stack: ['C++20', 'Win32', 'H.264', 'Python', 'XInput'],
+      role: 'Author & maintainer',
+      result: 'Open-source Windows client (< 1 MB) at 60 fps over USB.',
+      thumbnail: '/assets/project-h5.webp',
+      github: 'https://github.com/xdre4m524/iDeskRemote' as string | null,
+      demo: null as string | null,
+    },
   ],
 } as const;
 
